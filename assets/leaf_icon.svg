@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="256" height="256" fill="none">
+  <g stroke="#7f8773" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- left leaf -->
+    <path d="M50 78
+             C35 70, 21 57, 23 39
+             C24 30, 30 25, 36 24
+             C42 24, 48 29, 50 35" />
+    <!-- right leaf -->
+    <path d="M50 78
+             C65 70, 79 57, 77 39
+             C76 30, 70 25, 64 24
+             C58 24, 52 29, 50 35" />
+    <!-- center leaf -->
+    <path d="M50 78
+             C43 68, 37 57, 37 45
+             C37 34, 43 25, 50 19
+             C57 25, 63 34, 63 45
+             C63 57, 57 68, 50 78" />
+    <!-- inner veins -->
+    <path d="M50 74 C47 67, 45 61, 45 54" />
+    <path d="M50 74 C53 67, 55 61, 55 54" />
+    <path d="M50 34 C47 38, 45 42, 45 47" />
+    <path d="M50 34 C53 38, 55 42, 55 47" />
+    <!-- stem -->
+    <path d="M50 78 L50 92" />
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- circle background -->
+  <circle cx="30" cy="30" r="28" fill="#e8e8e0"/>
+  <!-- leaf shape -->
+  <path d="M30 44 C18 36 14 24 18 16 C22 8 30 12 30 12 C30 12 38 8 42 16 C46 24 42 36 30 44Z"
+        stroke="#4a5a40" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <!-- center vein -->
+  <line x1="30" y1="44" x2="30" y2="13" stroke="#4a5a40" stroke-width="1.2" opacity="0.7"/>
+  <!-- side veins -->
+  <path d="M30 35 Q23 30 20 24" stroke="#4a5a40" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M30 35 Q37 30 40 24" stroke="#4a5a40" stroke-width="1" fill="none" opacity="0.6"/>
+  <path d="M30 27 Q24 23 22 18" stroke="#4a5a40" stroke-width="0.9" fill="none" opacity="0.5"/>
+  <path d="M30 27 Q36 23 38 18" stroke="#4a5a40" stroke-width="0.9" fill="none" opacity="0.5"/>
+  <!-- stem -->
+  <line x1="30" y1="44" x2="30" y2="49" stroke="#4a5a40" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
